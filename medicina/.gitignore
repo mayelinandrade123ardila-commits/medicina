@@ -1,0 +1,33 @@
+# Composer
+/vendor/
+
+# Node
+/node_modules/
+
+# Environment
+.env
+.env.local
+
+# IDEs
+/.idea/
+/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database dumps
+*.sql
+
+# Uploads or generated files
+/uploads/
+/storage/
+
+# PHPUnit
+/phpunit.xml
+
+# Composer lock (optional)
+composer.lock
